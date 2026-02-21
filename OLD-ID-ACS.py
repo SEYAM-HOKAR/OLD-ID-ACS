@@ -31,7 +31,7 @@ def first_step():
     print("\033[1;32m JOIN OUR TELEGRAM CHANNEL✅ \033[0m\n")
     print("\033[1;32m ACS ✅ \033[0m\n")
     print("[!] AGE TELEGRAM CHANNEL JOIN KORO.")
-    print(f"[+] Channel Link: {https://t.me/attackcybersecurity}\n")
+    print(f"[+] Channel Link: {}\n")
 
     # Yeh direct Fb Group open 
     os.system(f"xdg-open https://t.me/attackcybersecurity")
